@@ -1,0 +1,15 @@
+# environments and caches
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# large / regenerable model file (recreate with: python train.py)
+artifacts/model.joblib
+
+# secrets - never commit API keys
+.env
+*.key
+
+# personal study notes (not part of the project)
+GUIDE_FOR_YOU.md

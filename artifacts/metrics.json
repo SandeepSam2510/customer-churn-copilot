@@ -1,0 +1,25 @@
+{
+  "cv": {
+    "Logistic Regression": {
+      "cv_auc": 0.846,
+      "cv_pr_auc": 0.6596
+    },
+    "XGBoost": {
+      "cv_auc": 0.8472,
+      "cv_pr_auc": 0.6679
+    }
+  },
+  "best": "XGBoost",
+  "threshold": 0.4499999999999999,
+  "test": {
+    "auc": 0.8455,
+    "pr_auc": 0.663,
+    "profit_model": 15330.0,
+    "profit_contact_everyone": 5480.0
+  },
+  "assumptions": {
+    "offer_cost": 20,
+    "customer_value": 300,
+    "save_rate": 0.3
+  }
+}
